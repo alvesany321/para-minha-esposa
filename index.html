@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz 2 anos de namoro! </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+
+
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="netflix logo.png" alt="" width="80px">
+        </div>
+        <nav>
+            <a href="#"> Início</a>
+            <a href="#"> Séries</a>
+            <a href="#"> Filmes</a>
+            <a href="#"> Minha lista</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="conteudo">
+            <p class="title"> Any e Camilla </p>
+            <p class="detalhes">
+                <span> 26 DE MAIO - 2 TEMPORADAS</span>
+                <span class="stars">
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                </span>
+                <p class="descricao">
+                    Nosso amor não precisa ser perfeito para ser incrível, pois ele é real, é sincero, e é isso que importa. A gente se entende no olhar, se apoia quando as coisas apertam e se diverte nos momentos mais simples. Já enfrentamos dias bons e outros nem tão fáceis assim, mas em todos eles, ter você ao meu lado fez tudo valer a pena.
+                    Você é o meu abrigo, minha calma nos dias difíceis e a pessoa com quem eu mais gosto de estar, em qualquer situação. Foi com você que eu entendi que amar é dividir a vida, cuidar, crescer junto. E mesmo quando surgem desafios, o que a gente tem só fica mais forte.
+                    Eu admiro muito quem você é, sua força, seu carinho comigo e o cuidado que você tem com o nosso amor. Não posso prometer ser perfeita, mas prometo continuar tentando, todos os dias, ser alguém melhor pra você, te amar cada vez mais e construir uma história cheia de momentos lindos ao seu lado.
+                    Feliz 2 anos de namoro, minha esposa. Eu te amo com tudo que sou. 🤍
+                </p>
+                <div class="botoes">
+                    <button><i class="fa-solid fa-play" style="color: rgb(0, 0, 0);"></i> Continuar</button>
+                    <button><i class="fa-solid fa-heart" style="color: rgb(0, 0, 0);"></i> Favorito</button>
+                </div>
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="momentos">
+        <h2> Nossos Momentos </h2>
+
+        <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide"> <img src="./fotos/2.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/3.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/4.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/5.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/6.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/7.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/8.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/9.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/10.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/11.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/12.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/13.jpeg"></div>
+            <div class="swiper-slide"> <img src="./fotos/14.jpeg"></div>
+        </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        26/05 - A data mais linda do mundo
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script> 
+    <script src="script.js"></script>
+
+    <script>
+        const swiper = new Swiper('.swiper', {
+            loop: true,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            slidesPerView: 2,
+            spaceBetween: 10,
+            loop: true,
+            breakpoints:{
+                600: {
+                    loop: true,
+                    slidesPerView: 3,
+                    spaceBetween: 15,
+                },
+                900: {
+                    loop: true,
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                }
+            }
+            });
+    </script>
+</body>
+</html>
